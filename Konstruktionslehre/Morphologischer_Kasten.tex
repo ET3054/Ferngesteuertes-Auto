@@ -1,0 +1,156 @@
+\begin{landscape}
+	\section{Morphologischer Kasten}
+	
+	\begin{table}[H]
+		\centering
+		\renewcommand{\arraystretch}{2}
+		
+		\begin{tabular}{
+				|>{\columncolor{blue!10}}c|
+				>{\columncolor{blue!10}}c|
+				p{3.7cm}|p{3.7cm}|p{3.7cm}|p{3.7cm}|p{3.7cm}|
+			}
+			\hline
+			\rowcolor{blue!10}
+			\tikzmarknode{nr0}{Nr.} &
+			\tikzmarknode{f0}{Funktion} &
+			\tikzmarknode{l10}{Lösung 1} &
+			\tikzmarknode{l20}{Lösung 2} &
+			\tikzmarknode{l30}{Lösung 3} &
+			\tikzmarknode{l40}{Lösung 4} &
+			\tikzmarknode{l50}{Lösung 5} \\
+			\hline
+			
+			\tikzmarknode{nr1}{1} &
+			\tikzmarknode{f1}{Lenkung} &
+			\tikzmarknode{l11}{Servomotor} &
+			\tikzmarknode{l21}{händisch} &
+			\tikzmarknode{l31}{keine Lenkung} &
+			\tikzmarknode{l41}{hydraulisch} &
+			\tikzmarknode{l51}{pneumatisch} \\
+			\hline
+			
+			\tikzmarknode{nr2}{2} &
+			\tikzmarknode{f2}{Antriebsart} &
+			\tikzmarknode{l12}{Verbrennungsmotor} &
+			\tikzmarknode{l22}{Elektromotor} &
+			\tikzmarknode{l32}{anschieben} &
+			\tikzmarknode{l42}{Zug} &
+			\tikzmarknode{l52}{Federkraft} \\
+			\hline
+			
+			\tikzmarknode{nr3}{3} &
+			\tikzmarknode{f3}{Fertigung Chassis} &
+			\tikzmarknode{l13}{3D-Druck} &
+			\tikzmarknode{l23}{Schuhkarton} &
+			\tikzmarknode{l33}{Metall} &
+			\tikzmarknode{l43}{Holz} &
+			\tikzmarknode{l53}{Lego} \\
+			\hline
+			
+			\tikzmarknode{nr4}{4} &
+			\tikzmarknode{f4}{Steuerung} &
+			\tikzmarknode{l14}{mobile Fernsteuerung} &
+			\tikzmarknode{l24}{lokale Bedienung} &
+			\tikzmarknode{l34}{zentrale Bedienung} &
+			\tikzmarknode{l44}{keine Steuerung} &
+			\tikzmarknode{l54}{--} \\
+			\hline
+			
+			\tikzmarknode{nr5}{5} &
+			\tikzmarknode{f5}{Fortbewegung} &
+			\tikzmarknode{l15}{Ketten} &
+			\tikzmarknode{l25}{Räder} &
+			\tikzmarknode{l35}{Beine} &
+			\tikzmarknode{l45}{Kufen} &
+			\tikzmarknode{l55}{aufschwimmen} \\
+			\hline
+			
+			\tikzmarknode{nr6}{6} &
+			\tikzmarknode{f6}{Verbindungstechnik} &
+			\tikzmarknode{l16}{Kleben} &
+			\tikzmarknode{l26}{verschrauben} &
+			\tikzmarknode{l36}{keine Befestigung} &
+			\tikzmarknode{l46}{festbinden} &
+			\tikzmarknode{l56}{einklemmen} \\
+			\hline
+		\end{tabular}
+		
+		% Beispiel: Verbindung ausgewählter Lösungen
+		\begin{tikzpicture}[remember picture,overlay]
+			%Rot
+			\draw[->,thick,red]
+			([yshift=5mm]l11.center)
+			--
+			([yshift=5mm]l22.center);
+			\draw[->,thick,red]
+			([yshift=5mm]l22.center)
+			--
+			([yshift=5mm]l13.center);
+			\draw[->,thick,red]
+			([yshift=5mm]l13.center)
+			--
+			([yshift=5mm]l14.center);
+			\draw[->,thick,red]
+			([yshift=5mm]l14.center)
+			--
+			([yshift=5mm]l25.center);
+			\draw[->,thick,red]
+			([yshift=5mm]l25.center)
+			--
+			([yshift=5mm]l16.center);
+			
+			%Blau
+			\draw[->,thick,blue]
+			([yshift=5mm]l31.center)
+			--
+			([yshift=5mm]l32.center);
+			\draw[->,thick,blue]
+			([yshift=5mm]l32.center)
+			--
+			([yshift=5mm]l53.center);
+			\draw[->,thick,blue]
+			([yshift=5mm]l53.center)
+			--
+			([yshift=5mm]l44.center);
+			\draw[->,thick,blue]
+			([yshift=5mm]l44.center)
+			--
+			([yshift=5mm]l45.center);
+			\draw[->,thick,blue]
+			([yshift=5mm]l45.center)
+			--
+			([yshift=5mm]l36.center);
+			
+			%Grün
+			\draw[->,thick,green]
+			([yshift=5mm]l21.center)
+			--
+			([yshift=5mm]l22.center);
+			\draw[->,thick,green]
+			([yshift=5mm]l22.center)
+			--
+			([yshift=5mm]l43.center);
+			\draw[->,thick,green]
+			([yshift=5mm]l43.center)
+			--
+			([yshift=5mm]l24.center);
+			\draw[->,thick,green]
+			([yshift=5mm]l24.center)
+			--
+			([yshift=5mm]l25.center);
+			\draw[->,thick,green]
+			([yshift=5mm]l25.center)
+			--
+			([yshift=5mm]l26.center);
+			
+			
+		\end{tikzpicture}
+		
+	\end{table}
+	\begin{itemize}
+		\item[\textcolor{red}{\textbullet}] Lösungsvariante 1
+		\item[\textcolor{blue}{\textbullet}] Lösungsvariante 2
+		\item[\textcolor{green}{\textbullet}] Lösungsvariante 3
+	\end{itemize}
+\end{landscape}

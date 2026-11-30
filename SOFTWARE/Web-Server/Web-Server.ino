@@ -1,7 +1,14 @@
 #include <WiFi.h>
+#include <ESP32Servo.h>
+#define NSLEEP 17
+#define ABIN1 5
+#define ABIN2 18
 
-const char* ssid = "FRITZ!Box 5690 VS";
-const char* password = "95798363731421596201";
+Servo servoD;
+
+
+const char* ssid = "WLAN_Name";
+const char* password = "WLAN_PASSWORT";
 
 NetworkServer server(80);
 
@@ -10,9 +17,48 @@ NetworkServer server(80);
 String fahrtrichtung = "STOP";
 String lenkrichtung = "GERADEAUS";
 
+void backwards() {
+  digitalWrite(NSLEEP, HIGH);
+  digitalWrite(ABIN1, LOW);
+  digitalWrite(ABIN2, HIGH);
+}
+
+void forward() {
+  digitalWrite(NSLEEP, HIGH);
+  digitalWrite(ABIN1, HIGH);
+  digitalWrite(ABIN2, LOW);
+}
+
+void brake() {
+  digitalWrite(NSLEEP, HIGH);
+  digitalWrite(ABIN1, HIGH);
+  digitalWrite(ABIN2, HIGH);
+}
+
+void sleepMotor() {
+  digitalWrite(NSLEEP, LOW);
+}
+
+void left(){
+  servoD.write(45);
+}
+
+void right(){
+  servoD.write(135);
+}
+
 void setup() {
+  pinMode(NSLEEP, OUTPUT);
+  pinMode(ABIN1, OUTPUT);
+  pinMode(ABIN2, OUTPUT);
+
+  digitalWrite(NSLEEP, LOW);
+  digitalWrite(ABIN1, LOW);
+  digitalWrite(ABIN2, LOW);
 
   Serial.begin(115200);
+  servoD.setPeriodHertz(50);
+  servoD.attach(19, 500, 2400);
   delay(1000);
 
   Serial.println();
@@ -178,6 +224,10 @@ void loop() {
           fahrtrichtung = "VORWÄRTS";
 
           Serial.println("Befehl: VORWÄRTS");
+
+          forward();
+
+
         }
 
 
@@ -186,6 +236,8 @@ void loop() {
           fahrtrichtung = "RÜCKWÄRTS";
 
           Serial.println("Befehl: RÜCKWÄRTS");
+
+          backwards();
         }
 
 
@@ -194,6 +246,12 @@ void loop() {
           fahrtrichtung = "STOP";
 
           Serial.println("Befehl: STOP");
+
+          brake();
+
+          delay(1000);
+
+          sleepMotor();
         }
 
 
@@ -206,6 +264,8 @@ void loop() {
           lenkrichtung = "LINKS";
 
           Serial.println("Befehl: LENKEN LINKS");
+
+          left();
         }
 
 
@@ -214,6 +274,8 @@ void loop() {
           lenkrichtung = "RECHTS";
 
           Serial.println("Befehl: LENKEN RECHTS");
+
+          right();
         }
       }
     }

@@ -1,0 +1,248 @@
+\begin{landscape}
+\section{Rangfolgeverfahren}
+\begin{table}[H]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	
+	% Spaltenbreiten
+	\begin{tabular}{
+			|m{6cm}|
+			*{7}{>{\centering\arraybackslash}m{0.9cm}|}
+			*{3}{>{\centering\arraybackslash}m{1.1cm}|}
+		}
+		
+		\hline
+		
+		% Tabellenkopf
+		\rule{0pt}{5cm}
+		\makecell[l]{
+			\textbf{ist wichtiger als (=2)}\\
+			\textbf{ist gleich wichtig (=1)}\\
+			\textbf{ist weniger wichtig (=0)}
+		}
+		&
+		\rotatebox{90}{\parbox{5cm}{Chassiemaße}}
+		&
+		\rotatebox{90}{\parbox{5cm}{Herstellungskosten}}
+		&
+		\rotatebox{90}{\parbox{5cm}{Lebensdauer}}
+		&
+		\rotatebox{90}{\parbox{5cm}{Recyclingfähigkeit}}
+		&
+		\rotatebox{90}{\parbox{5cm}{Lenkwinkel}}
+		&
+		\rotatebox{90}{\parbox{5cm}{Montage ohne Spezialwerkzeug}}
+		&
+		\rotatebox{90}{\parbox{5cm}{Montagezeit}}
+		&
+		\cellcolor{red!10}
+		\rotatebox{90}{\parbox{5cm}{Summe}}
+		&
+		\cellcolor{red!10}
+		\rotatebox{90}{\parbox{5cm}{Gewichtung}}
+		&
+		\cellcolor{red!10}
+		\rotatebox{90}{\parbox{5cm}{Rang}}
+		\\
+		
+		\hline
+		
+		% Bauraum
+		Chassiemaße
+		&
+		\cellcolor{gray!50}
+		&
+		\cellcolor{red!20}0
+		&
+		1
+		&
+		\cellcolor{green!20}2
+		&
+		1
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{red!10}6
+		&
+		\cellcolor{red!10}0,15
+		&
+		\cellcolor{red!10}4
+		\\
+		
+		\hline
+		
+		% Herstellungskosten
+		Herstellungskosten
+		&
+		\cellcolor{green!20}2
+		&
+		\cellcolor{gray!50}
+		&
+		1
+		&
+		\cellcolor{green!20}2
+		&
+		1
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{red!10}6
+		&
+		\cellcolor{red!10}0,15
+		&
+		\cellcolor{red!10}4
+		\\
+		
+		\hline
+		
+		% Lebensdauer
+		Lebensdauer
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{gray!50}
+		&
+		1
+		&
+		\cellcolor{red!20}0
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{red!10}5
+		&
+		\cellcolor{red!10}0,125
+		&
+		\cellcolor{red!10}6
+		\\
+		
+		\hline
+		
+		% Recyclingfähigkeit
+		Recyclingfähigkeit
+		&
+		\cellcolor{red!20}0
+		&
+		\cellcolor{red!20}0
+		&
+		1
+		&
+		\cellcolor{gray!50}
+		&
+		\cellcolor{red!20}0
+		&
+		\cellcolor{red!20}0
+		&
+		\cellcolor{red!20}0
+		&
+		\cellcolor{red!10}1
+		&
+		\cellcolor{red!10}0,025
+		&
+		\cellcolor{red!10}7
+		\\
+		
+		\hline
+		
+		% Lenkwinkel
+		Lenkwinkel
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{green!20}2
+		&
+		\cellcolor{green!20}2
+		&
+		\cellcolor{gray!50}
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{red!10}8
+		&
+		\cellcolor{red!10}0,2
+		&
+		\cellcolor{red!10}1
+		\\
+		
+		\hline
+		
+			% Montage ohne Spezialwerkzeug
+		Montage ohne Spezialwerkzeug
+		&
+		1
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{green!20}2
+		&
+		1
+		&
+		\cellcolor{gray!50}
+		&
+		1
+		&
+		\cellcolor{red!10}7
+		&
+		\cellcolor{red!10}0,175
+		&
+		\cellcolor{red!10}2
+		\\
+		
+		\hline
+		
+			% Montagezeit
+		Montagezeit
+		&
+		1
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{green!20}2
+		&
+		1
+		&
+		1
+		&
+		\cellcolor{gray!50}
+		&
+		\cellcolor{red!10}7
+		&
+		\cellcolor{red!10}0,175
+		&
+		\cellcolor{red!10}2
+		\\
+		
+		\hline
+		
+		% Summenzeile
+		\multicolumn{8}{|c|}{\textbf{Summe}}
+		&
+		\cellcolor{red!10}\textbf{40}
+		&
+		\multicolumn{2}{c|}{}
+		\\
+		
+		\hline
+		
+	\end{tabular}
+	
+	\caption{Gewichtungsmatrix der Wunschanforderungen}
+	\label{tab:gewichtungsmatrix}
+	
+\end{table}
+\end{landscape}

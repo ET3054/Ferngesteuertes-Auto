@@ -1,3 +1,4 @@
+```gitignore
 # Prerequisites
 *.d
 
@@ -60,34 +61,37 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
-# debug information files
+# Debug information files
 *.dwo
 
-# test output & cache
+# Test output & cache
 Testing/
 .cache/
 
 # KiCad backup folders
 *-backups/
 
-# Lokale KiCad History
+# KiCad local history
 .history/
 
-# KiCad lokale Dateien
+# KiCad local files
 *.kicad_prl
 fp-info-cache
-.history/
 
-# KiCad temporäre Routing-Dateien
+# KiCad temporary routing files
 temp-freerouting.dsn
 
-# KiCad lokale Dateien
-*.kicad_prl
-fp-info-cache
-.history/
-
-# KiCad temporäre Routing-Dateien
-temp-freerouting.dsn
-
-# Fertigungs-Plugin-Einstellungen
+# Fabrication plugin settings
 fabrication-toolkit-options.json
+
+# LaTeX auxiliary files
+*.aux
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+```

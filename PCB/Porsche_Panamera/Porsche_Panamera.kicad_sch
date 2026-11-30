@@ -3717,13 +3717,7 @@
 		)
 	)
 	(junction
-		(at 152.4 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "042ff019-e6ca-4707-bc0f-41e688f22b8b")
-	)
-	(junction
-		(at 162.56 26.67)
+		(at 162.56 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08251783-7196-4cd9-9a99-7a106716e98d")
@@ -3795,7 +3789,7 @@
 		(uuid "5cd40d2e-c41c-4e12-bf3e-7c4994787216")
 	)
 	(junction
-		(at 151.13 26.67)
+		(at 151.13 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6496a805-5d2e-466b-87f2-3f9c486c7777")
@@ -3855,6 +3849,12 @@
 		(uuid "9a1565ee-33fe-4079-916b-a25eb16b62f0")
 	)
 	(junction
+		(at 156.21 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a598f2f8-23a4-482c-adc2-2f8705b27f58")
+	)
+	(junction
 		(at 87.63 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3909,7 +3909,7 @@
 		(uuid "fccf1c7c-e93b-436e-a5a1-8154e781a80f")
 	)
 	(junction
-		(at 176.53 26.67)
+		(at 176.53 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe7db9b4-8e11-4b4e-8001-ec0c6494ae45")
@@ -4006,6 +4006,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 127) (xy 156.21 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ec99d99-7a39-462e-8258-23c7b508d859")
+	)
+	(wire
+		(pts
 			(xy 124.46 33.02) (xy 124.46 27.94)
 		)
 		(stroke
@@ -4016,7 +4026,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 127) (xy 168.91 127)
+			(xy 156.21 127) (xy 168.91 127)
 		)
 		(stroke
 			(width 0)
@@ -4026,7 +4036,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 26.67) (xy 176.53 26.67)
+			(xy 162.56 25.4) (xy 176.53 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4186,7 +4196,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 26.67) (xy 214.63 26.67)
+			(xy 176.53 25.4) (xy 214.63 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4226,7 +4236,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 119.38) (xy 152.4 119.38)
+			(xy 168.91 119.38) (xy 156.21 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4266,7 +4276,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 63.5) (xy 187.96 63.5)
+			(xy 187.96 72.39) (xy 198.12 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4303,36 +4313,6 @@
 			(type default)
 		)
 		(uuid "38776ed0-4253-4156-afb3-7a3d1d4c2aa5")
-	)
-	(wire
-		(pts
-			(xy 152.4 127) (xy 152.4 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39241c73-34cb-433a-98db-474a510bf982")
-	)
-	(wire
-		(pts
-			(xy 120.65 160.02) (xy 152.4 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39b5693c-e46f-4a34-8212-6090e6c50ab5")
-	)
-	(wire
-		(pts
-			(xy 176.53 26.67) (xy 176.53 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bb83329-82f7-40b2-b830-7fb66e397c35")
 	)
 	(wire
 		(pts
@@ -4403,16 +4383,6 @@
 			(type default)
 		)
 		(uuid "4cd1bab0-f594-4d0c-9329-6dca52eb97ee")
-	)
-	(wire
-		(pts
-			(xy 190.5 63.5) (xy 190.5 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "509c2db4-54e8-4777-a6ff-8a6e3d9e269a")
 	)
 	(wire
 		(pts
@@ -4513,16 +4483,6 @@
 			(type default)
 		)
 		(uuid "5c245044-515f-4983-b3e1-a0cd54b29345")
-	)
-	(wire
-		(pts
-			(xy 190.5 72.39) (xy 198.12 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d150ac8-8e11-43ee-ae15-3f434aca3499")
 	)
 	(wire
 		(pts
@@ -4806,6 +4766,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 25.4) (xy 162.56 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3378f8-72aa-4558-b896-af47d938c189")
+	)
+	(wire
+		(pts
 			(xy 63.5 125.73) (xy 63.5 128.27)
 		)
 		(stroke
@@ -4976,7 +4946,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 26.67) (xy 214.63 102.87)
+			(xy 214.63 25.4) (xy 214.63 102.87)
 		)
 		(stroke
 			(width 0)
@@ -5066,6 +5036,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 25.4) (xy 151.13 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8394193-e133-47d0-9247-b1e60c895818")
+	)
+	(wire
+		(pts
 			(xy 81.28 111.76) (xy 63.5 111.76)
 		)
 		(stroke
@@ -5073,26 +5053,6 @@
 			(type default)
 		)
 		(uuid "bab831ab-0a97-4048-8df8-e5067a8bc9ec")
-	)
-	(wire
-		(pts
-			(xy 151.13 25.4) (xy 151.13 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb0b25b7-445f-4f91-b999-d758bf80cdb8")
-	)
-	(wire
-		(pts
-			(xy 162.56 26.67) (xy 162.56 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bca1394c-12b1-4e21-9a30-a219aaeee23c")
 	)
 	(wire
 		(pts
@@ -5216,7 +5176,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 119.38) (xy 152.4 127)
+			(xy 156.21 119.38) (xy 156.21 127)
 		)
 		(stroke
 			(width 0)
@@ -5226,7 +5186,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 63.5) (xy 187.96 85.09)
+			(xy 187.96 72.39) (xy 187.96 85.09)
 		)
 		(stroke
 			(width 0)
@@ -5316,13 +5276,13 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 26.67) (xy 151.13 38.1)
+			(xy 176.53 25.4) (xy 176.53 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e26ed07e-56fa-48b4-9a12-84611aeabaab")
+		(uuid "e3024db5-7f82-48a2-9439-dbd70f762b8f")
 	)
 	(wire
 		(pts
@@ -5336,7 +5296,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 26.67) (xy 162.56 26.67)
+			(xy 151.13 25.4) (xy 162.56 25.4)
 		)
 		(stroke
 			(width 0)
@@ -8057,7 +8017,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8f895b49-fcf6-46de-93fb-7da704eb34cd")
 		(property "Reference" "USBC1"
 			(at 41.91 57.15 0)
@@ -9583,6 +9542,84 @@
 			(project "Porsche_Panamera"
 				(path "/12ffdc67-d068-4434-bbf9-becd33107f60"
 					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 156.21 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d9054de5-d524-432f-9a55-3249dbf51933")
+		(property "Reference" "#PWR022"
+			(at 156.21 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 156.21 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 156.21 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e01040dd-4472-46fd-9589-5acd55022d66")
+		)
+		(instances
+			(project "Porsche_Panamera"
+				(path "/12ffdc67-d068-4434-bbf9-becd33107f60"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)

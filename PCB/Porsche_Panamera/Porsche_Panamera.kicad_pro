@@ -514,6 +514,21 @@
         "wire_width": 6
       },
       {
+        "clearance": 0.05,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Medium",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.6,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -521,9 +536,24 @@
         "microvia_drill": 0.1,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.8,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.05,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Test",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -544,8 +574,12 @@
         "pattern": "*Power*"
       },
       {
-        "netclass": "Default",
+        "netclass": "Test",
         "pattern": "GND*"
+      },
+      {
+        "netclass": "Medium",
+        "pattern": "*Medium*"
       }
     ]
   },
@@ -719,7 +753,7 @@
         "uuid": "12ffdc67-d068-4434-bbf9-becd33107f60"
       }
     ],
-    "used_designators": "L1-2,D1-14,#PWR1-21,C1-14,U1-6,M1-2,R1-7,SW1,USBC1,J1-5",
+    "used_designators": "L1-2,D1-14,#PWR1-22,C1-14,U1-6,M1-2,R1-7,SW1,USBC1,J1-5",
     "variants": []
   },
   "sheets": [

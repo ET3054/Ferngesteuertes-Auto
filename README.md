@@ -28,6 +28,19 @@ Ferngesteuertes-Auto/
   </li>
 
   <li>
+    📁 <a href="./Konstruktionslehre/">Konstruktionslehre/</a>
+    <ul>
+      <li><i> Dateien zum Bearbeitungsprozess</i></li>
+      <li>
+        📁 <a href="./Konstruktionslehre/Bilder">Bilder/</a>
+        <ul>
+          <li><i> Bilddateien und technische Zeichnungen</i></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+
+  <li>
     📁 <a href="./PCB/">PCB/</a>
     <ul>
       <li>
